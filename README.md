@@ -4,14 +4,16 @@ Write a summary once and show it between the abstract and introduction in HTML,
 Word and Typst PDF. The filter creates an unnumbered section using ordinary
 Pandoc blocks. It preserves Markdown formatting and leaves the wording to you.
 
-## Install locally
+## Install
 
-From the project where you want to use the filter, run the following command.
-Adjust the path if the two projects are in different folders.
+Run this command from your Quarto project.
 
 ```sh
-quarto add ../quarto-plain-language-summary
+quarto add seanthimons/quarto-plain-language-summary
 ```
+
+Then add `plain-language-summary` to your document's `filters` list.
+See [example.qmd](example.qmd) for a complete paper.
 
 ## Write the summary in the paper
 
