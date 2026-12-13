@@ -1,0 +1,21 @@
+---
+title: "Where should we test the water next?"
+format:
+  html:
+    number-sections: true
+  typst: default
+  docx: default
+filters: [plain-language-summary]
+abstract: |
+  This simulated pilot compared detection frequencies across four regions.
+---
+
+# Plain language summary
+
+In this example, we tested water at **40 sites** before it went through treatment.
+About one in three samples contained chemicals called PFAS. We found them most
+often in the South, so we would test more sites there first.
+
+# Introduction
+
+The pilot helped us choose where to collect more samples.

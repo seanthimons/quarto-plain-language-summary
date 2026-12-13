@@ -1,0 +1,5 @@
+title: Plain language summary
+version: 0.1.0
+contributes:
+  filters:
+    - plain-language-summary.lua
